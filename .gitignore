@@ -1,0 +1,4 @@
+# Local backups made while editing
+*.bak
+*.bak.*
+*.orig

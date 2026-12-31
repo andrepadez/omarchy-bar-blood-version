@@ -1,0 +1,11 @@
+{
+  "tooltip.title": "Blood %1",
+  "tooltip.released": "Released %1",
+  "tooltip.hint": "Right-click to check now. Middle-click for the release page.",
+  "tooltip.unavailable": "Blood release unavailable. Right-click to retry.",
+  "notify.title": "Blood %1 released",
+  "notify.body": "New Blood release (was %1).",
+  "tooltip.installed": "Installed: %1",
+  "tooltip.mismatch": "Installed: %1 (not the latest)",
+  "tooltip.hintUpdate": "Click to update Blood. Right-click to check now. Middle-click for the release page."
+}

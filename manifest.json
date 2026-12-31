@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pastilhas.blood-release",
+  "name": "Blood Release",
+  "version": "1.0.0",
+  "author": "pastilhas",
+  "description": "Shows the latest Blood release and notifies when it changes",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Blood Release",
+    "description": "Shows the latest Blood release and notifies when it changes",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
