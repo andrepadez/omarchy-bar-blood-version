@@ -4,9 +4,11 @@ An [Omarchy](https://omarchy.org) bar widget that shows the latest release of th
 [Blood](https://github.com/anomalyco/blood) language, tells you when a new one
 ships, and blinks when the Blood installed on your machine is not that release.
 
-```
- v0.0.28
-```
+<p align="center">
+  <img src="docs/blink.gif" width="320" alt="The Blood release widget fading out and back in on the Omarchy bar">
+</p>
+
+<p align="center"><em>The widget blinks while the Blood installed on your machine is not the latest release.</em></p>
 
 ## What it does
 
