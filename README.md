@@ -40,18 +40,48 @@ something to install.
 
 ## Install
 
+Requires `curl`, `flock` and `timeout` (all standard on Omarchy). Blood itself is
+optional: without it the widget still shows the latest release, it just never blinks.
+
+**1. Add the plugin.** This clones it into `~/.config/omarchy/plugins/` and turns it on:
+
 ```sh
 omarchy plugin add https://github.com/andrepadez/omarchy-bar-blood-version.git --enable
 ```
 
-Or put the folder in `~/.config/omarchy/plugins/` yourself, then:
+**2. Choose where it sits on the bar.** The widget starts on the right side. To put
+it somewhere else, for example on the left side after the workspaces:
 
 ```sh
-omarchy bar put pastilhas.blood-release --section left
+omarchy bar move pastilhas.blood-release --section left --after omarchy.workspaces
 ```
 
-Requires `curl`, `flock` and `timeout` (all standard on Omarchy). Blood itself is
-optional: without it the widget still shows the latest release, it just never blinks.
+`--section` can be `left`, `right`, `tray`, or one of the centre sections (`center`,
+`centerBegin`, `centerEnd`), and `--before`, `--after` and `--index` pick the spot
+within it. On a display with a camera notch, avoid the centre sections, which sit
+under the notch.
+
+**3. Check it.** The widget shows the latest tag within a few seconds. It stays quiet
+until the next release, which is when the notification is sent.
+
+Manual install, if you would rather not use `plugin add`: clone the repository into
+a folder named after the plugin id, then enable it.
+
+```sh
+git clone https://github.com/andrepadez/omarchy-bar-blood-version.git \
+  ~/.config/omarchy/plugins/pastilhas.blood-release
+omarchy plugin enable pastilhas.blood-release
+```
+
+Update and remove:
+
+```sh
+omarchy plugin update pastilhas.blood-release
+omarchy plugin remove pastilhas.blood-release
+```
+
+If you edit the plugin's files yourself, run `omarchy restart shell` afterwards: the
+bar only re-measures and re-reads a widget's colours when the shell restarts.
 
 ## Files
 
